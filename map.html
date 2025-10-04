@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карта</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="map.js"></script>
+</head>
+<body class="h-screen w-screen overflow-hidden bg-black flex flex-col">
+
+  <!-- Шапка -->
+  <header class="w-full flex justify-between items-center bg-black/70 text-white px-4 py-3 z-10">
+    <div class="flex items-center space-x-2">
+      <span class="text-xl">🌍</span>
+      <span class="text-sm md:text-lg font-semibold">Кликни в любую точку и узнай погоду</span>
+    </div>
+    <button onclick="goToHistory()" 
+            class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded text-white shadow-md transition">
+      История
+    </button>
+  </header>
+
+  <!-- Карта -->
+  <main class="flex-1 w-full">
+    <img src="assets/images/map.jpg" 
+         alt="Карта мира" 
+         id="world-map" 
+         class="w-full h-full object-cover cursor-crosshair">
+  </main>
+
+</body>
+</html>
